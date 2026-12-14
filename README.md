@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/CYQ111999/CYQ111999/main/assets/scouting-legion.jpg" alt="Scouting Legion banner" width="100%">
+[![The Rumbling highlight](https://raw.githubusercontent.com/CYQ111999/CYQ111999/main/assets/video/rumbling.gif)](https://raw.githubusercontent.com/CYQ111999/CYQ111999/main/assets/video/rumbling.mp4)
 
-[![Highlight clip](https://raw.githubusercontent.com/CYQ111999/CYQ111999/main/assets/video/highlight.gif)](https://raw.githubusercontent.com/CYQ111999/CYQ111999/main/assets/video/highlight.mp4)
-
-<sub>点击预览打开 16s / 720p 片段</sub>
+<sub>点击预览打开 31s / 720p 片段</sub>
 
 # Liwei · CYQ111999
 
@@ -80,7 +78,7 @@
 - 邮箱、个人站点、所在地、公司/学校：GitHub 公开资料为空，待本人确认后补充。
 - GitHub Achievements 徽章：未核实到已获得徽章。
 - AI 辅助工程的具体工具、提示词策略与更细的协作过程：待本人确认后补充。
-- 主界面图片：已添加页首 Banner 与高燃片段动态预览。
+- 主界面：页首为 The Rumbling 高燃片段动态预览。
 - 实习经历细节：`IM-Server` 仓库描述写有「实习项目改造」，具体公司与时间未核实，暂不展示。
 
 ---

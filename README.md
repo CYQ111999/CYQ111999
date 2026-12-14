@@ -44,7 +44,7 @@
 
 ## Impact / 影响力
 
-- 原创项目仓库 **5** 个（不含个人资料仓库），累计 **18 stars**（截至 2026-12-14，按 GitHub API 统计：`mooc-shuake-assistant` 7 / `go-` 3 / `gin-mall` 3 / `IM-Server` 3 / `bluebell` 2）。
+- 原创项目仓库 **5** 个（不含个人资料仓库）；各项目实时 stars 见上表徽章，本次复核合计 **19 stars**（2026-12-14：`mooc-shuake-assistant` 7 / `gin-mall` 4 / `go-` 3 / `IM-Server` 3 / `bluebell` 2）。
 - **5 followers**（页首徽章为动态数据）。
 - 上游 PR：**7 个**——`rook` 2、`seaweed-block` 1、`fillprompt` 3、`OpsiMate` 1；核实到 `4 open / 3 closed`，合并状态待补充。
 - GitHub Achievements：待补充（当前成就页未显示可核实的已获得徽章）。

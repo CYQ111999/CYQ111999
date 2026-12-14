@@ -2,7 +2,7 @@
 
 [![The Rumbling highlight](https://raw.githubusercontent.com/CYQ111999/CYQ111999/main/assets/video/rumbling.gif)](https://raw.githubusercontent.com/CYQ111999/CYQ111999/main/assets/video/rumbling.mp4)
 
-<sub>点击预览打开 31s / 720p 片段</sub>
+<sub>整段 31s 循环预览 · 点击打开 720p 原片</sub>
 
 # Liwei · CYQ111999
 

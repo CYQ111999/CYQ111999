@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/CYQ111999/CYQ111999/main/assets/scouting-legion.jpg" alt="Scouting Legion banner" width="100%">
+
 # Liwei · CYQ111999
 
 **Go 后端开发 | AI 辅助工程 · 问题定位 · Web API · 开源协作**
@@ -74,7 +76,7 @@
 - 邮箱、个人站点、所在地、公司/学校：GitHub 公开资料为空，待本人确认后补充。
 - GitHub Achievements 徽章：未核实到已获得徽章。
 - AI 辅助工程的具体工具、提示词策略与更细的协作过程：待本人确认后补充。
-- 主界面图片：支持添加，待本人提供图片文件与展示位置。
+- 主界面图片：已添加页首 Banner（Scouting Legion 主题）；图像版权归原作品权利人，仅作个人兴趣展示。
 - 实习经历细节：`IM-Server` 仓库描述写有「实习项目改造」，具体公司与时间未核实，暂不展示。
 
 ---
